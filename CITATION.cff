@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you reference or use this software or technical specification, please cite it using the metadata below."
+title: "heib12-lang & heib12 OS Language Studio"
+authors:
+  - family-names: "Alheib Klel"
+    given-names: "Salh"
+    alias: "ALFR33"
+repository-code: "https://github.com/ALFR33/heib12-lang"
+url: "https://heib12.com"
+date-released: 2026-03-01
+license: "MIT"
